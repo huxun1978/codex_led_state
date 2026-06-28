@@ -48,8 +48,8 @@ Ledlight/
 
 ### 3.2 WiFi 配置
 ```cpp
-const char* STA_SSID = "TP-LINK_EA98";   // 家庭 WiFi 名称
-const char* STA_PASS = "huxun1509";       // WiFi 密码
+const char* STA_SSID = "YOUR_WIFI_SSID";   // 家庭 WiFi 名称
+const char* STA_PASS = "YOUR_WIFI_PASSWORD";       // WiFi 密码
 ```
 
 ESP32 优先连接家庭 WiFi（STA 模式），电脑和 ESP32 在同一网络下可正常上网。

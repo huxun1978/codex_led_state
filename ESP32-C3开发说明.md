@@ -429,8 +429,8 @@ while ($true) {
 
 ```cpp
 // 连接到你家的 WiFi（STA 模式）
-const char* STA_SSID = "TP-LINK_EA98";  // 改为你的 WiFi 名
-const char* STA_PASS = "huxun1509";     // 改为你的 WiFi 密码
+const char* STA_SSID = "YOUR_WIFI_SSID";  // 改为你的 WiFi 名
+const char* STA_PASS = "YOUR_WIFI_PASSWORD";     // 改为你的 WiFi 密码
 
 // 备用 AP 热点（STA 连接失败时启用）
 const char* AP_SSID = "Codex-LED";

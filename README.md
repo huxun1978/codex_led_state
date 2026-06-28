@@ -30,7 +30,7 @@ python scripts\codex_companion.py --wifi demo
 ## Hardware
 
 - ESP32-C3, 24xWS2812 (GPIO3)
-- WiFi: TP-LINK_EA98
+- WiFi: YOUR_WIFI_SSID
 - mDNS: codex-led.local
 
 ## Docs

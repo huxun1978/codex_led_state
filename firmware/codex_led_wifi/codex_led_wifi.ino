@@ -1,4 +1,4 @@
-
+﻿
 /*
  * Codex LED Status Indicator - ESP32-C3 Firmware (WiFi + Serial) v2.0
  *
@@ -26,8 +26,8 @@
 
 // ===== WiFi?? =====
 // ??? ?????WiFi???? ???
-const char* STA_SSID = "TP-LINK_EA98";
-const char* STA_PASS = "huxun1509";
+const char* STA_SSID = "YOUR_WIFI_SSID";
+const char* STA_PASS = "YOUR_WIFI_PASSWORD";
 
 // AP??????STA????????
 const char* AP_SSID = "Codex-LED";
